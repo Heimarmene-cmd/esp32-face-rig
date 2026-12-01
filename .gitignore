@@ -1,0 +1,15 @@
+/build/
+/managed_components/
+/sdkconfig
+/sdkconfig.old
+/.venv/
+/.espressif/
+/.vscode/settings.json
+/.env
+__pycache__/
+*.pyc
+*.dll
+*.so
+*.elf
+*.bin
+*.log

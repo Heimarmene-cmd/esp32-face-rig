@@ -1,0 +1,16 @@
+{
+  "rig": "esp32-face-v1",
+  "loop": false,
+  "keyframes": [
+    { "ms": 0, "pose": {} },
+    { "ms": 180, "pose": { "look_x": -75 } },
+    { "ms": 490, "pose": { "head_roll": -75, "brow_right": 80 } },
+    { "ms": 760, "pose": { "jaw_open": 50, "brow_left": 25 } },
+    { "ms": 1080, "pose": { "jaw_open": 18, "smile": 70, "lid_left": 100 } },
+    { "ms": 1320, "pose": { "lid_left": 0 } },
+    { "ms": 1850, "pose": {
+      "head_roll": 0, "look_x": 0, "brow_left": 0, "brow_right": 0, "jaw_open": 0, "smile": 0
+    } },
+    { "ms": 2180, "pose": {} }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "rig": "esp32-face-v1",
+  "bones": {
+    "head": null,
+    "left_brow": "head",
+    "right_brow": "head",
+    "left_eye": "head",
+    "right_eye": "head",
+    "left_pupil": "left_eye",
+    "right_pupil": "right_eye",
+    "left_lid": "left_eye",
+    "right_lid": "right_eye",
+    "jaw": "head",
+    "upper_lip": "head",
+    "lower_lip": "jaw"
+  },
+  "channels": {
+    "head_x": {
+      "bones": [
+        "head"
+      ],
+      "min": -100,
+      "max": 100,
+      "neutral": 0,
+      "description": "Move the entire face left or right. Positive moves right."
+    },
+    "head_y": {
+      "bones": [
+        "head"
+      ],
+      "min": -100,
+      "max": 100,
+      "neutral": 0,
+      "description": "Move the entire face up or down. Positive moves down."
+    },
+    "head_roll": {
+      "bones": [
+        "head"
+      ],
+      "min": -100,
+      "max": 100,
+      "neutral": 0,
+      "description": "Tilt the entire face. Positive rolls clockwise."
+    },
+    "look_x": {
+      "bones": [
+        "left_pupil",
+        "right_pupil"
+      ],
+      "min": -100,
+      "max": 100,
+      "neutral": 0,
+      "description": "Move both pupils horizontally within their eyes. Positive looks right."
+    },
+    "look_y": {
+      "bones": [
+        "left_pupil",
+        "right_pupil"
+      ],
+      "min": -100,
+      "max": 100,
+      "neutral": 0,
+      "description": "Move both pupils vertically within their eyes. Positive looks down."
+    },
+    "lid_left": {
+      "bones": [
+        "left_lid"
+      ],
+      "min": 0,
+      "max": 100,
+      "neutral": 0,
+      "description": "Close the viewer-left eyelid. At 100 the eye is shut."
+    },
+    "lid_right": {
+      "bones": [
+        "right_lid"
+      ],
+      "min": 0,
+      "max": 100,
+      "neutral": 0,
+      "description": "Close the viewer-right eyelid. At 100 the eye is shut."
+    },
+    "brow_left": {
+      "bones": [
+        "left_brow"
+      ],
+      "min": -100,
+      "max": 100,
+      "neutral": 0,
+      "description": "Raise the viewer-left brow. Negative lowers it."
+    },
+    "brow_right": {
+      "bones": [
+        "right_brow"
+      ],
+      "min": -100,
+      "max": 100,
+      "neutral": 0,
+      "description": "Raise the viewer-right brow. Negative lowers it."
+    },
+    "jaw_open": {
+      "bones": [
+        "jaw"
+      ],
+      "min": 0,
+      "max": 100,
+      "neutral": 0,
+      "description": "Open the mouth and lower the jaw."
+    },
+    "smile": {
+      "bones": [
+        "upper_lip",
+        "lower_lip"
+      ],
+      "min": -100,
+      "max": 100,
+      "neutral": 0,
+      "description": "Curve the mouth corners up for a smile or down for a frown."
+    }
+  },
+  "units": "percent of control travel",
+  "clip": {
+    "max_keyframes": 16,
+    "max_duration_ms": 10000,
+    "interpolation": "smoothstep",
+    "first_keyframe_ms": 0,
+    "missing_channels": "Carry forward the previous keyframe, starting from neutral.",
+    "end": "Hold the final pose, or repeat when loop is true and the first and last poses match."
+  }
+}

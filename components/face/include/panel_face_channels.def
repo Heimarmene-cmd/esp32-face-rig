@@ -1,0 +1,13 @@
+// Stable order for version 1 clips. Values are percentages of each control's travel.
+// PANEL_FACE_CHANNEL(id, JSON name, bone, minimum, maximum, description)
+PANEL_FACE_CHANNEL(HEAD_X, head_x, head, -100, 100, "Move the entire face left or right. Positive moves right.")
+PANEL_FACE_CHANNEL(HEAD_Y, head_y, head, -100, 100, "Move the entire face up or down. Positive moves down.")
+PANEL_FACE_CHANNEL(HEAD_ROLL, head_roll, head, -100, 100, "Tilt the entire face. Positive rolls clockwise.")
+PANEL_FACE_CHANNEL(LOOK_X, look_x, gaze, -100, 100, "Move both pupils horizontally within their eyes. Positive looks right.")
+PANEL_FACE_CHANNEL(LOOK_Y, look_y, gaze, -100, 100, "Move both pupils vertically within their eyes. Positive looks down.")
+PANEL_FACE_CHANNEL(LID_LEFT, lid_left, left_lid, 0, 100, "Close the viewer-left eyelid. At 100 the eye is shut.")
+PANEL_FACE_CHANNEL(LID_RIGHT, lid_right, right_lid, 0, 100, "Close the viewer-right eyelid. At 100 the eye is shut.")
+PANEL_FACE_CHANNEL(BROW_LEFT, brow_left, left_brow, -100, 100, "Raise the viewer-left brow. Negative lowers it.")
+PANEL_FACE_CHANNEL(BROW_RIGHT, brow_right, right_brow, -100, 100, "Raise the viewer-right brow. Negative lowers it.")
+PANEL_FACE_CHANNEL(JAW_OPEN, jaw_open, jaw, 0, 100, "Open the mouth and lower the jaw.")
+PANEL_FACE_CHANNEL(SMILE, smile, lips, -100, 100, "Curve the mouth corners up for a smile or down for a frown.")
